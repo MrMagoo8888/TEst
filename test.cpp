@@ -36,6 +36,19 @@ int main() {
     } else {
         printf("Wrong! The correct answer is Croissant.\n");
     }
-    
+
+    printf("What is the currency of Japan\n");
+    printf("1Dollar\n");
+    printf("2Euro\n");
+    printf("3Yen\n");
+    printf("4Peso\n");
+    int currency;
+    cin >> currency;
+    if (currency == 3) {
+        printf("Correct!\n");
+    } else {
+        printf("Wrong! The correct answer is Yen.\n");
+    }
+
 
 }
